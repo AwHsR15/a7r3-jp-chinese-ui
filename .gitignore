@@ -1,0 +1,12 @@
+# Sony's font files and camera backups must never be committed
+fonts/
+camera_backup/
+*.ltt
+*.ttf
+*.bin
+*.exe
+*.dat
+*.log
+__pycache__/
+a7r3/
+pmcafull/
